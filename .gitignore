@@ -1,0 +1,8 @@
+.env
+data/resume.pdf
+data/profile.json
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+evals/out/

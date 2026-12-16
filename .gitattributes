@@ -1,0 +1,7 @@
+# Store text files with LF line endings, whatever OS edits them.
+* text=auto eol=lf
+
+# Binary files: never touch their bytes.
+*.pdf binary
+*.png binary
+*.jpg binary

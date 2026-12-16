@@ -1,8 +1,23 @@
+# Secrets: only the template is committed
 .env
-data/resume.pdf
-data/profile.json
+.env.*
+!.env.example
+
+# Personal data: resume, parsed profile, charts
+data/*
+!data/.gitkeep
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
+
+# Tool caches
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Evaluation output
 evals/out/

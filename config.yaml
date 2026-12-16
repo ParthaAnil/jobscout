@@ -1,0 +1,25 @@
+# What JobScout searches for.
+# Tavily budget: titles x locations x 5 Tavily adapters must be <= 10 searches per run.
+
+search:
+  titles:
+    - Python Developer
+    - Agentic AI Engineer
+  locations:
+    - Kochi
+  country: in
+
+# Company career sites searched through Tavily (domain only, no https://)
+companies:
+  - name: TCS
+    domain: tcs.com
+  - name: Infosys
+    domain: infosys.com
+  - name: Cognizant
+    domain: cognizant.com
+
+# Company job boards on Greenhouse, Lever and Ashby. Filled in during Step 5.
+ats:
+  greenhouse: []
+  lever: []
+  ashby: []

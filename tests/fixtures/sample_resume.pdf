@@ -1,0 +1,94 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4558 >>
+stream
+BT /F2 20 Tf 44 724.0 Td (ARJUN MENON) Tj ET
+BT /F1 12 Tf 44 708.0 Td (Junior Python Developer | Agentic AI) Tj ET
+BT /F1 9.5 Tf 44 695.0 Td (Kochi, Kerala, India | arjun.menon@example.com | +91 90000 00000 | github.com/example-arjun) Tj ET
+BT /F2 11.5 Tf 44 666.5 Td (SUMMARY) Tj ET
+0.5 w 0.6 G 44 662.5 m 568 662.5 l S 0 G
+BT /F1 10 Tf 44 646.7 Td (Computer Science graduate \(2025\) with hands-on experience building Python backends and LLM-powered tools.) Tj ET
+BT /F1 10 Tf 44 633.9 Td (Built REST APIs with FastAPI and worked with PostgreSQL and Docker during a 6-month internship. Built a) Tj ET
+BT /F1 10 Tf 44 621.1 Td (retrieval-augmented chatbot that runs on local models. Looking for a Python Developer or Agentic AI Engineer role.) Tj ET
+BT /F2 11.5 Tf 44 598.6 Td (SKILLS) Tj ET
+0.5 w 0.6 G 44 594.6 m 568 594.6 l S 0 G
+BT /F1 10 Tf 44 578.8 Td (Languages: Python, SQL, JavaScript \(basic\)) Tj ET
+BT /F1 10 Tf 44 565.0 Td (Backend: FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy) Tj ET
+BT /F1 10 Tf 44 551.2 Td (Data and AI: pandas, NumPy, scikit-learn, LangChain, Ollama, sentence-transformers, prompt engineering) Tj ET
+BT /F1 10 Tf 44 537.4 Td (Databases: PostgreSQL, SQLite, pgvector) Tj ET
+BT /F1 10 Tf 44 523.6 Td (Tools: Git, GitHub, Docker, Linux, pytest, VS Code) Tj ET
+BT /F1 10 Tf 44 509.8 Td (Currently learning: Apache Spark \(online course, in progress\), AWS fundamentals) Tj ET
+BT /F2 11.5 Tf 44 487.3 Td (EXPERIENCE) Tj ET
+0.5 w 0.6 G 44 483.3 m 568 483.3 l S 0 G
+BT /F2 10.5 Tf 44 463.8 Td (Python Developer Intern - Nilavu Tech Labs, Kochi | Jan 2025 - Jun 2025) Tj ET
+BT /F1 10 Tf 47 450.0 Td (-) Tj ET
+BT /F1 10 Tf 58 450.0 Td (Built 6 REST API endpoints in FastAPI for an internal inventory tool used by a team of 15.) Tj ET
+BT /F1 10 Tf 47 436.2 Td (-) Tj ET
+BT /F1 10 Tf 58 436.2 Td (Wrote SQLAlchemy models and SQL queries for a PostgreSQL database of about 50,000 rows.) Tj ET
+BT /F1 10 Tf 47 422.4 Td (-) Tj ET
+BT /F1 10 Tf 58 422.4 Td (Added pytest unit tests that raised the API module's test coverage from 40% to 75%.) Tj ET
+BT /F1 10 Tf 47 408.6 Td (-) Tj ET
+BT /F1 10 Tf 58 408.6 Td (Packaged the service with Docker for the team's staging server.) Tj ET
+BT /F2 11.5 Tf 44 386.1 Td (PROJECTS) Tj ET
+0.5 w 0.6 G 44 382.1 m 568 382.1 l S 0 G
+BT /F2 10.5 Tf 44 362.6 Td (DocuChat - RAG chatbot over PDF documents | Python, LangChain, Ollama, pgvector, Streamlit) Tj ET
+BT /F1 10 Tf 47 348.8 Td (-) Tj ET
+BT /F1 10 Tf 58 348.8 Td (Answers questions about uploaded PDFs using a local Llama model, so no data leaves the machine.) Tj ET
+BT /F1 10 Tf 47 335.0 Td (-) Tj ET
+BT /F1 10 Tf 58 335.0 Td (Stored document embeddings in PostgreSQL with pgvector and retrieved the top 5 chunks per question.) Tj ET
+BT /F1 10 Tf 47 321.2 Td (-) Tj ET
+BT /F1 10 Tf 58 321.2 Td (Built a Streamlit interface that shows the source passage for every answer.) Tj ET
+BT /F2 10.5 Tf 44 303.7 Td (ExpenseLens - personal expense analyser | Python, pandas, matplotlib, Flask) Tj ET
+BT /F1 10 Tf 47 289.9 Td (-) Tj ET
+BT /F1 10 Tf 58 289.9 Td (Parses bank-statement CSV files, sorts spending into categories with simple rules, and charts monthly trends.) Tj ET
+BT /F1 10 Tf 47 276.1 Td (-) Tj ET
+BT /F1 10 Tf 58 276.1 Td (Flask web page to upload a CSV file and download a summary report.) Tj ET
+BT /F2 10.5 Tf 44 258.6 Td (Campus Placement Portal - college team project, 4 members | Flask, SQLite, HTML, CSS) Tj ET
+BT /F1 10 Tf 47 244.8 Td (-) Tj ET
+BT /F1 10 Tf 58 244.8 Td (Built the login and job-listing pages and designed the SQLite schema for students and companies.) Tj ET
+BT /F2 11.5 Tf 44 222.3 Td (EDUCATION) Tj ET
+0.5 w 0.6 G 44 218.3 m 568 218.3 l S 0 G
+BT /F2 10.5 Tf 44 198.8 Td (B.Tech in Computer Science and Engineering - Malabar College of Engineering, Kerala | 2021 - 2025) Tj ET
+BT /F1 10 Tf 44 185.0 Td (CGPA 7.8 / 10. Final-year project: DocuChat \(above\).) Tj ET
+BT /F2 11.5 Tf 44 162.5 Td (CERTIFICATIONS) Tj ET
+0.5 w 0.6 G 44 158.5 m 568 158.5 l S 0 G
+BT /F1 10 Tf 47 142.7 Td (-) Tj ET
+BT /F1 10 Tf 58 142.7 Td (Python for Data Science - online certificate, 2024) Tj ET
+BT /F1 10 Tf 47 128.9 Td (-) Tj ET
+BT /F1 10 Tf 58 128.9 Td (Introduction to Docker - online certificate, 2024) Tj ET
+BT /F2 11.5 Tf 44 106.4 Td (LANGUAGES) Tj ET
+0.5 w 0.6 G 44 102.4 m 568 102.4 l S 0 G
+BT /F1 10 Tf 44 86.6 Td (English \(professional\), Malayalam \(native\), Hindi \(conversational\)) Tj ET
+0.45 g BT /F1 8 Tf 44 24 Td (Fictional sample resume for JobScout development and testing. Not a real person.  Page 1 of 1) Tj ET 0 g
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info << /Title (Sample Resume - Arjun Menon \(fictional\)) /Producer (JobScout sample) >> >>
+startxref
+5066
+%%EOF

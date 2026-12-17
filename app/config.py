@@ -81,7 +81,7 @@ class Settings(BaseSettings):
 @lru_cache
 def get_settings() -> Settings:
     """Read the environment once per process."""
-    return Settings()  # type: ignore[call-arg]
+    return Settings()
 
 
 class Company(BaseModel):
